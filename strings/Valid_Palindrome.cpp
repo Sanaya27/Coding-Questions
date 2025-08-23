@@ -2,7 +2,7 @@ class Solution{
     public:
 
     bool isValidCharacter(char ch){
-        if(ch>=0 && ch<=9){
+        if(ch>='0' && ch<='9'){
             return true;
         }
         if(ch>='a' && ch<='z'){
@@ -42,4 +42,5 @@ class Solution{
         }
         return true;
     }
+
 };
